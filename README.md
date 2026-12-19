@@ -131,6 +131,40 @@ I describe these as technologies I have worked with or am actively learning—no
 
 هدفم ساخت نرم‌افزارهای کاربردی، سبک، قابل نگهداری و قابل اعتماد است. در معرفی پروژه‌ها، قابلیت‌های پیاده‌سازی‌شده را از امکانات آزمایشی یا برنامه‌های آینده جدا می‌کنم.
 
+
+## Tizandish Studio
+
+**Tizandish (تیزاندیش)** is my independent technology and creative studio initiative. I use it as a home for practical software products, experiments, and collaborative digital projects—not as a claim that every idea listed here is already a finished commercial service.
+
+The studio's direction brings together:
+
+- **Software development:** lightweight web applications, Android utilities, browser-based tools, and interactive experiences.
+- **AI and automation:** useful AI-assisted workflows, developer tools, project automation, and responsible integrations.
+- **Creative technology:** image and media utilities, subtitle workflows, productivity tools, and digital experiences.
+- **Engineering foundations:** testing, debugging, secure integrations, documentation, deployment, and maintainable architecture.
+
+### Collaboration
+
+I'm interested in constructive collaborations with developers, designers, researchers, educators, and people with practical product ideas. Possible ways to work together include:
+
+- Building and improving open-source projects.
+- Prototyping useful web or Android applications.
+- Exploring AI-assisted tools and workflow automation.
+- UX, accessibility, localization, and Persian-language software.
+- Testing, documentation, code review, and technical research.
+
+I welcome clear proposals, honest feedback, and small experiments that can grow into reliable products. I aim to communicate project status transparently and distinguish working features from prototypes and future plans.
+
+**Studio presence:** Rubika — [@Tizandish_studio](https://rubika.ir/Tizandish_studio)
+
+### تیزاندیش | استودیو فناوری و خلاقیت
+
+«تیزاندیش» نام فعالیت مستقل من در حوزه فناوری و خلاقیت دیجیتال است؛ بستری برای توسعه نرم‌افزارهای کاربردی، ابزارهای هوشمند، اتوماسیون و همکاری‌های فنی. تمرکز این استودیو بر ساخت راهکارهای سبک و قابل استفاده، توسعه وب و اندروید، ابزارهای مبتنی بر هوش مصنوعی، محصولات رسانه‌ای و بهبود تجربه کاربری است.
+
+از همکاری سازنده با برنامه‌نویسان، طراحان، پژوهشگران، دانشجویان و صاحبان ایده استقبال می‌کنم؛ به‌ویژه در زمینه توسعه متن‌باز، ساخت نمونه اولیه، تست و بهبود نرم‌افزار، ابزارهای هوشمند، بومی‌سازی فارسی و پژوهش‌های کاربردی.
+
+هدف تیزاندیش تبدیل ایده‌های مفید به محصولات قابل اتکا و مستند است؛ با شفافیت درباره وضعیت واقعی هر قابلیت و احترام به امنیت، حریم خصوصی و مجوزهای نرم‌افزاری.
+
 ---
 
 <p align="center">
