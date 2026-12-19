@@ -1,77 +1,139 @@
-<!--
-  Profile README for arashrajabifar1-tech
-  Keep project descriptions and skill levels aligned with the actual repositories.
--->
+<!-- Profile README: arashrajabifar1-tech -->
 
 <h1 align="center">Hi, I'm Arash Rajabifar 👋</h1>
 <p align="center">
-  <strong>Software Developer · Independent Builder · Computer Engineering Student</strong><br/>
-  Building practical web and Android projects with a focus on lightweight tools, usability, and reliable workflows.
+  <strong>Computer Engineering Student · Software Developer · Independent Builder</strong><br/>
+  I build practical web apps, Android utilities, browser tools, and small games.
 </p>
 
 <p align="center">
-  <a href="https://github.com/arashrajabifar1-tech">GitHub Profile</a> ·
-  <a href="https://github.com/arashrajabifar1-tech?tab=repositories">Repositories</a> ·
-  <a href="https://github.com/arashrajabifar1-tech?tab=projects">Projects</a>
+  <a href="https://github.com/arashrajabifar1-tech?tab=repositories">Browse all repositories</a> ·
+  <a href="https://github.com/arashrajabifar1-tech?tab=projects">GitHub Projects</a> ·
+  <a href="https://github.com/arashrajabifar1-tech">GitHub profile</a>
 </p>
 
 ---
 
 ## About me
 
-I'm a computer engineering student who enjoys turning ideas into useful software. I work on browser-based applications, Android projects, small productivity tools, and experiments that combine software development with AI-assisted workflows.
+I'm a computer engineering student interested in turning ideas into useful software. My projects range from local-first browser applications and Android tools to games and development utilities.
 
-I prefer lightweight, understandable solutions and local-first experiences where practical. I am continuously improving my engineering skills through building, testing, documenting, and refining real projects.
+I enjoy working across the product lifecycle: understanding a problem, building a focused solution, testing it, documenting its limits, and improving it iteratively. I prefer lightweight solutions that remain usable on modest devices.
 
-- 🔭 **Current focus:** Web applications, Android tooling, developer utilities, and quality-focused project workflows.
-- 🌱 **Learning:** JavaScript, modern frontend development, application architecture, and automated testing.
-- 🧰 **Approach:** Build incrementally, document limitations honestly, and verify behavior instead of making unsupported claims.
-- 🤝 **Collaboration:** Open to constructive feedback, learning, and suitable software projects.
+- 🔭 **Building:** Web applications, Android tools, creative utilities, and browser-based games.
+- 🌱 **Learning:** JavaScript, modern frontend development, software architecture, automated testing, and secure deployment.
+- 🧪 **Engineering interests:** GitHub Actions, CI workflows, debugging, offline-first design, and AI-assisted development.
+- 🤝 **Open to:** Feedback, collaboration, and suitable junior-level software opportunities.
 
-## Featured projects
+## Featured work
 
-A selection of public repositories. Each project link opens its source code and documentation.
+These six public projects provide a representative view of my work across Android, web applications, media tools, and games.
 
-| Project | What it does |
-|---|---|
-| [XP Paint](https://github.com/arashrajabifar1-tech/Paint-xp) | A lightweight browser drawing app inspired by classic Windows Paint, with a Capacitor-based Android build path. |
-| [Smart Print Pro](https://github.com/arashrajabifar1-tech/Smart-print-pro) | Android printing utility with a multilingual Persian/English/Arabic/Turkish interface and multiple print workflows. |
-| [Subtitle Studio](https://github.com/arashrajabifar1-tech/Subtitle-Studio) | Privacy-first subtitle editor for SRT files, with local video preview and Persian/Arabic text support. |
-| [Green Escape](https://github.com/arashrajabifar1-tech/sefineh_sabz) | Mobile-first HTML5 arcade game with aircraft and brick-breaker gameplay modes. |
-| [Tizandish Image Studio](https://github.com/arashrajabifar1-tech/image_cutter) | Browser-based image editing, conversion, cropping, and background-processing tools. |
-| [Hamood Escape](https://github.com/arashrajabifar1-tech/Hamood-scape) | Lightweight Persian-first HTML5 arcade game published with GitHub Pages. |
-| [Smart Tunnel Pro](https://github.com/arashrajabifar1-tech/SmartTunnelpro) | Android VPN client project exploring Android VpnService and sing-box integration. |
-| [Space Cadet Reborn](https://github.com/arashrajabifar1-tech/Space-Cadet-Pinball-Xp) | Android porting project based on existing open-source Space Cadet Pinball engine work; build and device validation are ongoing. |
+### 1. XP Paint — browser drawing app with an Android build path
 
-## Tech & tools
+A compact drawing application inspired by the classic Windows Paint workflow. It includes a canvas, drawing and shape tools, selection, text, image import/export, local autosave, and a PWA shell. A Capacitor-based Android packaging workflow is also included.
 
-**Working with / building:** HTML5, CSS, JavaScript, PHP, Python, C++, SQL, Android, Capacitor, Git, GitHub, GitHub Actions, and Vercel.
+- **Source code:** [Paint-xp](https://github.com/arashrajabifar1-tech/Paint-xp)
+- **Android build workflow:** [GitHub Actions](https://github.com/arashrajabifar1-tech/Paint-xp/actions/workflows/android-apk.yml)
+- **Build guide:** [Android build instructions](https://github.com/arashrajabifar1-tech/Paint-xp/blob/main/ANDROID-BUILD-FA.md)
+- **Persian documentation:** [README-FA](https://github.com/arashrajabifar1-tech/Paint-xp/blob/main/README-FA.md)
+- **Current scope note:** The Layers panel is a UI prototype; true independent multi-layer compositing is not implemented yet.
 
-**Current learning path:** JavaScript fundamentals and modern frontend development, with continued practice in testing, debugging, secure application structure, and deployment.
+### 2. Smart Print Pro — multilingual Android printing utility
 
-> Skill labels describe technologies I have used or am actively learning; they are not claims of expert-level proficiency.
+An Android printing project with a Persian, English, Arabic, and Turkish interface. Its documented workflows include Android system printing, bounded IPP/IPPS network printing, multi-image page layouts, PDF preparation, and experimental device-specific connection paths.
 
-## Development principles
+- **Source code:** [Smart-print-pro](https://github.com/arashrajabifar1-tech/Smart-print-pro)
+- **Release history and available builds:** [GitHub Releases](https://github.com/arashrajabifar1-tech/Smart-print-pro/releases)
+- **Build and validation history:** [GitHub Actions](https://github.com/arashrajabifar1-tech/Smart-print-pro/actions)
+- **Installation and troubleshooting:** [Installation guide](https://github.com/arashrajabifar1-tech/Smart-print-pro/blob/main/docs/INSTALLATION.md)
+- **Important:** Published APKs are debug-signed test builds. Printer compatibility depends on the exact model and protocol; successful CI does not prove physical printing.
 
-- Keep projects lightweight and usable on modest devices.
-- Prefer local processing and privacy-conscious defaults when possible.
-- Use clear boundaries between stable features and experimental work.
-- Add automated checks where practical, and distinguish CI results from real-device testing.
-- Respect upstream licenses, third-party assets, and user data.
+### 3. Subtitle Studio — privacy-first subtitle editor
+
+A lightweight subtitle editor focused on SubRip (SRT) files and local video preview. It supports UTF-8 subtitle import/export, Persian and Arabic text, timestamp editing, caption sorting, find/replace, timing shifts, and validation of common subtitle errors.
+
+- **Source code:** [Subtitle-Studio](https://github.com/arashrajabifar1-tech/Subtitle-Studio)
+- **Automated checks:** [Repository Actions](https://github.com/arashrajabifar1-tech/Subtitle-Studio/actions)
+- **Issue tracker:** [Report a bug or suggest a feature](https://github.com/arashrajabifar1-tech/Subtitle-Studio/issues)
+- **Privacy:** Current subtitle editing and preview happen locally in the browser.
+- **Current scope note:** Embedded subtitle extraction, burned-in subtitle OCR, automatic translation, video text removal, and MP4 rendering are not part of the current release.
+
+### 4. Tizandish Image Studio — browser-based image tools
+
+A Persian-first image editor for cropping, conversion, image adjustments, and background-processing workflows. It includes responsive light/dark interfaces and browser-side processing, with an optional server-side viewpoint endpoint for AI-assisted editing when correctly configured.
+
+- **Open the web app:** [Tizandish Image Studio](https://tizandish-image-studio.vercel.app)
+- **Source code:** [image_cutter](https://github.com/arashrajabifar1-tech/image_cutter)
+- **Browser regression workflow:** [Browser tests](https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/browser-regression.yml)
+- **Experimental API checks:** [v3.4 regression workflow](https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/v3.4-regression.yml)
+- **Deployment note:** The live deployment's active commit and AI provider configuration must be checked independently. AI editing is not represented as available until the deployed API health check and a real provider request succeed.
+
+### 5. Green Escape — mobile-first HTML5 arcade game
+
+A touch-oriented space-action game built with HTML5 Canvas. It includes aircraft gameplay, an Air Brick Breaker mode, stage progression, local progress storage, multilingual interface text, and an installable PWA shell.
+
+- **Play the web game:** [Green Escape](https://sefinehsabz.vercel.app)
+- **Source code:** [sefineh_sabz](https://github.com/arashrajabifar1-tech/sefineh_sabz)
+- **Browser tests and Android builds:** [GitHub Actions](https://github.com/arashrajabifar1-tech/sefineh_sabz/actions)
+- **Releases:** [Downloadable releases](https://github.com/arashrajabifar1-tech/sefineh_sabz/releases)
+- **Quality note:** Automated browser checks and Android build workflows are documented in the repository; physical-device gameplay still needs separate verification.
+
+### 6. Hamood Escape — lightweight Persian-first browser game
+
+A compact HTML5 arcade game with a Persian right-to-left interface. The project is designed to run directly in a modern browser and is published through GitHub Pages.
+
+- **Play online:** [Hamood Escape](https://arashrajabifar1-tech.github.io/Hamood-scape/)
+- **Source code:** [Hamood-scape](https://github.com/arashrajabifar1-tech/Hamood-scape)
+- **Deployment workflow:** [GitHub Actions](https://github.com/arashrajabifar1-tech/Hamood-scape/actions/workflows/deploy-pages.yml)
+- **Feedback:** [Issues](https://github.com/arashrajabifar1-tech/Hamood-scape/issues)
+
+## More projects
+
+- [Smart Tunnel Pro](https://github.com/arashrajabifar1-tech/SmartTunnelpro) — Android VPN client project exploring Android `VpnService` and sing-box integration. Review the repository's release notes carefully: source and published APK versions may differ.
+- [Space Cadet Reborn](https://github.com/arashrajabifar1-tech/Space-Cadet-Pinball-Xp) — Android porting project based on existing open-source Space Cadet Pinball engine work. Build, device validation, and third-party asset-rights checks remain important outstanding tasks.
+- [Image Cutter](https://github.com/arashrajabifar1-tech/image_cutter) — the source repository behind Tizandish Image Studio.
+- [All public repositories](https://github.com/arashrajabifar1-tech?tab=repositories) — browse the complete public project list.
+
+## Technologies & tools
+
+**Used in projects:** HTML5, CSS, JavaScript, PHP, Python, C++, SQL, Android, Capacitor, Git, GitHub, GitHub Actions, and Vercel.
+
+**Currently strengthening:** JavaScript fundamentals, frontend engineering, application architecture, automated testing, debugging, and secure deployment.
+
+I describe these as technologies I have worked with or am actively learning—not as claims of expert-level proficiency.
+
+## How I approach development
+
+- Keep applications lightweight and practical for modest hardware.
+- Prefer local processing and privacy-conscious defaults where feasible.
+- Separate stable functionality from experimental features.
+- Use automated tests where practical, while distinguishing CI results from real-device validation.
+- Document limitations and compatibility requirements clearly.
+- Respect upstream licenses, third-party assets, credentials, and user data.
 
 ## فارسی
 
-سلام! من آرش رجبی‌فر، دانشجوی مهندسی کامپیوتر و علاقه‌مند به توسعه نرم‌افزار هستم. روی پروژه‌های وب، ابزارهای اندرویدی، برنامه‌های کاربردی سبک و گردش‌کارهای توسعه با کمک هوش مصنوعی کار می‌کنم.
+سلام! من آرش رجبی‌فر، دانشجوی مهندسی کامپیوتر و توسعه‌دهندهٔ مستقل پروژه‌های نرم‌افزاری هستم. روی برنامه‌های وب، ابزارهای اندرویدی، ویرایشگرهای سبک، ابزارهای رسانه‌ای و بازی‌های مرورگری کار می‌کنم.
 
-تمرکزم ساخت ابزارهای مفید، ساده و قابل نگهداری است. در کنار توسعه، روی یادگیری جاوااسکریپت، معماری نرم‌افزار، تست، رفع خطا و انتشار مطمئن پروژه‌ها کار می‌کنم.
+### نمونه‌کارهای منتخب
 
-**حوزه‌های فعالیت:** توسعه وب و HTML/CSS/JavaScript، ابزارهای اندروید، PHP و پایگاه داده، ابزارهای توسعه، اتوماسیون GitHub Actions و استقرار با Vercel.
+- **[XP Paint](https://github.com/arashrajabifar1-tech/Paint-xp):** برنامه نقاشی با ابزارهای کلاسیک، ذخیره محلی، خروجی تصویر و مسیر ساخت اندروید.
+- **[Smart Print Pro](https://github.com/arashrajabifar1-tech/Smart-print-pro):** ابزار چاپ اندرویدی چندزبانه با آماده‌سازی PDF و مسیرهای مختلف چاپ؛ سازگاری چاپگر باید برای مدل واقعی بررسی شود.
+- **[Subtitle Studio](https://github.com/arashrajabifar1-tech/Subtitle-Studio):** ویرایش زیرنویس SRT، تنظیم زمان‌بندی و پیش‌نمایش ویدئو به‌صورت محلی.
+- **[Tizandish Image Studio](https://tizandish-image-studio.vercel.app):** ویرایش، برش و تبدیل تصویر در مرورگر؛ قابلیت AI به پیکربندی سرویس وابسته است.
+- **[Green Escape](https://sefinehsabz.vercel.app):** بازی اکشن فضایی با کنترل لمسی، حالت آجرشکن و مراحل متنوع.
+- **[Hamood Escape](https://arashrajabifar1-tech.github.io/Hamood-scape/):** بازی سبک HTML5 با رابط فارسی و انتشار از طریق GitHub Pages.
 
-**رویکرد من:** قابلیت‌های واقعی را شفاف معرفی می‌کنم، وضعیت آزمایشی را با نسخه پایدار اشتباه نمی‌گیرم و تا حد امکان تغییرات را مرحله‌ای و قابل بررسی انجام می‌دهم.
+### مهارت‌ها و مسیر یادگیری
+
+با HTML، CSS، JavaScript، PHP، Python، C++، SQL و ابزارهایی مانند Git، GitHub Actions، Capacitor و Vercel کار کرده‌ام و همچنان در حال تقویت مهارت‌هایم، به‌ویژه در جاوااسکریپت، تست نرم‌افزار و معماری برنامه‌ها هستم.
+
+هدفم ساخت نرم‌افزارهای کاربردی، سبک، قابل نگهداری و قابل اعتماد است. در معرفی پروژه‌ها، قابلیت‌های پیاده‌سازی‌شده را از امکانات آزمایشی یا برنامه‌های آینده جدا می‌کنم.
 
 ---
 
 <p align="center">
-  <em>Thanks for visiting — feedback and thoughtful collaboration are welcome.</em><br/>
-  <strong>ممنون از بازدیدت؛ از پیشنهادها و بازخوردهای سازنده استقبال می‌کنم.</strong>
+  <em>Thanks for visiting. Feedback, ideas, and thoughtful collaboration are welcome.</em><br/>
+  <strong>از بازدیدت ممنونم؛ از پیشنهادها و همکاری‌های سازنده استقبال می‌کنم.</strong>
 </p>
