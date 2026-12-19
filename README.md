@@ -12,6 +12,12 @@
   <a href="https://github.com/arashrajabifar1-tech">GitHub profile</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/arashrajabifar1-tech/Paint-xp/actions/workflows/android-apk.yml"><img src="https://github.com/arashrajabifar1-tech/Paint-xp/actions/workflows/android-apk.yml/badge.svg?branch=main" alt="XP Paint Android build status"></a>
+  <a href="https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/browser-regression.yml"><img src="https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/browser-regression.yml/badge.svg?branch=main" alt="Image Studio browser tests"></a>
+  <a href="https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/v3.4-regression.yml"><img src="https://github.com/arashrajabifar1-tech/image_cutter/actions/workflows/v3.4-regression.yml/badge.svg?branch=main" alt="Image Studio API regression tests"></a>
+</p>
+
 ---
 
 ## About me
