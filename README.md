@@ -161,7 +161,7 @@ I'm interested in constructive collaborations with developers, designers, resear
 
 I welcome clear proposals, honest feedback, and small experiments that can grow into reliable products. I aim to communicate project status transparently and distinguish working features from prototypes and future plans.
 
-**Studio presence:** Rubika — [@Tizandish_studio](https://rubika.ir/Tizandish_studio)
+**Studio presence:** [Telegram](https://t.me/Tizandish_studio) · [Rubika](https://rubika.ir/Tizandish_studio)
 
 ### تیزاندیش | استودیو فناوری و خلاقیت
 
