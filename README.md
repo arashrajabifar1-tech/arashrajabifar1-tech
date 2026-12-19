@@ -140,6 +140,10 @@ I describe these as technologies I have worked with or am actively learning—no
 
 ## Tizandish Studio
 
+<p align="center">
+  <img src="assets/tizandish-studio-avatar.webp" width="104" alt="Tizandish Studio logo" />
+</p>
+
 **Tizandish (تیزاندیش)** is my independent technology and creative studio initiative. I use it as a home for practical software products, experiments, and collaborative digital projects—not as a claim that every idea listed here is already a finished commercial service.
 
 The studio's direction brings together:
